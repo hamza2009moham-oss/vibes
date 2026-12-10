@@ -20,7 +20,7 @@
             margin:15px;
         }
         nav ul li a {
-            color: white;
+            color: rgb(150, 185, 23);
             text-decoration: none;
             font-weight: bold;
         }
@@ -57,8 +57,6 @@
         }
         button:hover {
             background-color: #0065e0;
+            color : #ffffff;
             
-        }
-        button:hover a {
-            color: #ffffff;
         }
